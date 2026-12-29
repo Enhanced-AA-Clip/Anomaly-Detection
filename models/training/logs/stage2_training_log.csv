@@ -1,0 +1,2 @@
+epoch,batch,total_loss,segmentation_loss,classification_loss,orthogonal_loss
+1,1,2.2479147911071777,2.0876641273498535,0.16013817489147186,0.001124269445426762

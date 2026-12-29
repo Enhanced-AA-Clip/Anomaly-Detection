@@ -1,0 +1,2 @@
+epoch,global_step,total_loss,segmentation_loss,orthogonal_loss,learning_rate
+1,1,1.4886943101882935,1.488564372062683,0.0012996467994526029,1e-05
